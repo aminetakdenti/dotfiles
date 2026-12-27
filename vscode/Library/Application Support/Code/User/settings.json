@@ -1,4 +1,7 @@
 {
+  "js/ts.tsserver.node.path": "/Users/amine-dcb/.bun/bin/bun",
+  "npm.scriptRunner": "bun",
+
   "git.autofetch": true,
   "git.confirmSync": false,
   "git.suggestSmartCommit": false,

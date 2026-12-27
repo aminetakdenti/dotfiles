@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "bun: test",
+      "type": "process",
+      "command": "${userHome}/dotfiles/scripts/bun-test.sh",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "bun: test current file",
+      "type": "process",
+      "command": "${userHome}/dotfiles/scripts/bun-test.sh",
+      "args": ["${file}"],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "bun: type check",
+      "type": "shell",
+      "command": "bun --bun run tsc --noEmit",
+      "group": "build",
+      "problemMatcher": "$tsc"
+    }
+  ]
+}

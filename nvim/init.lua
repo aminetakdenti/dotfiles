@@ -712,6 +712,20 @@ do
     },
   }
 
+  -- Run the TypeScript server (and the tsserver it spawns) on Bun
+  local bun = vim.fn.exepath 'bun'
+  if bun ~= '' then servers.ts_ls.cmd = { bun, '--bun', vim.fn.stdpath 'data' .. '/mason/bin/typescript-language-server', '--stdio' } end
+
+  -- Run tests and type checks through Bun in a terminal split
+  local function run_in_split(cmd)
+    vim.cmd 'botright 15new'
+    vim.fn.jobstart(cmd, { term = true })
+  end
+  local bun_test = vim.fn.expand '~/dotfiles/scripts/bun-test.sh'
+  vim.keymap.set('n', '<leader>rt', function() run_in_split { bun_test } end, { desc = '[R]un [t]ests (bun)' })
+  vim.keymap.set('n', '<leader>rf', function() run_in_split { bun_test, vim.fn.expand '%:p' } end, { desc = '[R]un tests in [f]ile (bun)' })
+  vim.keymap.set('n', '<leader>rc', function() run_in_split { 'bun', '--bun', 'run', 'tsc', '--noEmit' } end, { desc = '[R]un type [c]heck (bun)' })
+
   vim.pack.add {
     gh 'neovim/nvim-lspconfig',
     gh 'mason-org/mason.nvim',

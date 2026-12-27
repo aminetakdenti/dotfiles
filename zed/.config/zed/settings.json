@@ -200,6 +200,10 @@
       },
     },
     "vtsls": {
+      "binary": {
+        "path": "/Users/amine-dcb/.bun/bin/bun",
+        "arguments": ["--bun", "/Users/amine-dcb/Library/Application Support/Zed/languages/vtsls/node_modules/@vtsls/language-server/bin/vtsls.js", "--stdio"],
+      },
       "settings": {
         "typescript": {
           "updateImportsOnFileMove": {

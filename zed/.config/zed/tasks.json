@@ -1,0 +1,15 @@
+[
+  {
+    "label": "bun: test",
+    "command": "$HOME/dotfiles/scripts/bun-test.sh",
+  },
+  {
+    "label": "bun: test $ZED_FILENAME",
+    "command": "$HOME/dotfiles/scripts/bun-test.sh \"$ZED_FILE\"",
+    "tags": ["js-test", "ts-test", "tsx-test"],
+  },
+  {
+    "label": "bun: type check",
+    "command": "bun --bun run tsc --noEmit",
+  },
+]

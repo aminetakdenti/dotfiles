@@ -1,0 +1,10 @@
+schema = 1
+slug = "kill"
+title = "Kill"
+icon = "xmark.circle"
+tint = "red"
+
+[[commands]]
+name = "kill"
+title = "Kill"
+argv = ["/usr/bin/open", "switchblade://mode/processes"]

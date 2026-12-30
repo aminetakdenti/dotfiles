@@ -1,0 +1,6 @@
+opencode.password
+opencode.password.tmp.*
+gif.tsv
+gif.tsv.tmp.*
+*.tmp.*
+.DS_Store

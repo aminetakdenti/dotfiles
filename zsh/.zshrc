@@ -44,7 +44,6 @@ alias vi='nvim'
 alias cd='z'
 alias oc='opencode'
 alias lg='lazygit'
-alias pk="$HOME/dotfiles/scripts/proc-kill.sh"
 alias gclonep='git clone git@github-personal:'
 alias gclonew='git clone git@github-work:'
 

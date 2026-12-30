@@ -44,6 +44,7 @@ alias vi='nvim'
 alias cd='z'
 alias oc='opencode'
 alias lg='lazygit'
+alias pk="$HOME/dotfiles/scripts/proc-kill.sh"
 alias gclonep='git clone git@github-personal:'
 alias gclonew='git clone git@github-work:'
 
@@ -100,4 +101,6 @@ source <(tea completion zsh)
 eval "$(rbenv init - zsh)"
 # Load project environment when launching Zed from a shell.
 eval "$(direnv hook zsh)"
-eval "$(rbenv init - zsh)"
+
+# opencode
+export PATH=/Users/amine-dcb/.opencode/bin:$PATH

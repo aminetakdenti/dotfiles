@@ -1,0 +1,16 @@
+schema = 1
+slug = "bluetooth"
+title = "Bluetooth"
+icon = "dot.radiowaves.left.and.right"
+tint = "blue"
+
+[[commands]]
+name = "toggle"
+title = "Toggle Bluetooth"
+icon = "power"
+argv = ["/opt/homebrew/bin/blueutil", "--power", "toggle"]
+
+[[commands]]
+name = "manage"
+title = "Manage Bluetooth"
+argv = ["/usr/bin/open", "switchblade://mode/bluetooth"]
